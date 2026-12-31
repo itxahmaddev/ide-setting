@@ -220,5 +220,11 @@
         "WORK": "Visualize JSON data as an interactive diagram directly inside VS Code.",
         "marketpalcelink": "https://marketplace.visualstudio.com/items?itemName=AykutSarac.jsoncrack-vscode",
         "id": "AykutSarac.jsoncrack-vscode"
+    },
+    {
+        "Name": "800-Theme",
+        "WORK": "800+ VS Code Themes",
+        "marketpalcelink": "https://marketplace.visualstudio.com/items?itemName=itxahmaddev.800-plus-theme",
+        "id": "itxahmaddev.800-plus-theme"
     }
 ]
